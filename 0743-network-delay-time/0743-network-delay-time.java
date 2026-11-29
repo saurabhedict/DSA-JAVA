@@ -183,10 +183,7 @@ class Solution {
        }
 
        int ans = Integer.MIN_VALUE;
-       for(int i = 1; i<n+1; i++){
-        ans = Math.max(ans, dist[i]);
-       }
-
+       for(int i = 1; i<=n; i++) ans = Math.max(ans, dist[i]);
        if(ans == Integer.MAX_VALUE) return -1;
        return ans;
     }
