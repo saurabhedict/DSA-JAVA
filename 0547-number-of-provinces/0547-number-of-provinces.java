@@ -112,11 +112,11 @@ class Solution {
         int leaderOfB = find(b, arr);
         if(size[leaderOfA] > size[leaderOfB]) {
             arr[leaderOfB] = leaderOfA;
-            size[leaderOfA]++;
+            size[leaderOfA] += size[leaderOfB];
         }
         else{
             arr[leaderOfA] = leaderOfB;
-            size[leaderOfB]++;
+            size[leaderOfB] += size[leaderOfA];
         }
         
     }
