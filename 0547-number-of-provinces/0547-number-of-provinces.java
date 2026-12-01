@@ -152,7 +152,9 @@ class Solution {
     public int find(int a, int[] arr){
         if(arr[a] == a) return a;
         int leaderOfA = arr[a];
-        return arr[a] = find(leaderOfA, arr);
+        int leaderOfGroupA = find(leaderOfA, arr);
+        arr[a] = leaderOfGroupA;
+        return leaderOfGroupA;
     }//log(n)
     public void union(int a, int b, int[] arr, int[] size){
         int leaderOfA = find(a, arr);
