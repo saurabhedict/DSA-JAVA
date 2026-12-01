@@ -199,7 +199,7 @@ class Solution {
     public int find(int a, int[] arr){
         if(arr[a] == a) return a;
         return arr[a] = find(arr[a], arr);
-    }//O(1)
+    }//O(1) : Path Compression
     public void union(int a, int b, int[] arr, int[] size){
         int leaderOfA = find(a, arr);
         int leaderOfB = find(b, arr);
@@ -232,4 +232,4 @@ class Solution {
         }
         return count;
     }
-} //O(n2*log(n))
+} //O(n2)
