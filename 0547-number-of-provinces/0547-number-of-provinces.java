@@ -106,11 +106,11 @@ class Solution {
         if(arr[a] == a) return a;
         int leaderOfA = arr[a];
         return find(leaderOfA, arr);
-    }//O(n)
+    }
     public void union(int a, int b, int[] arr, int[] size){
         int leaderOfA = find(a, arr);
         int leaderOfB = find(b, arr);
-        if(size[leaderOfA] > leaderOfB) {
+        if(size[leaderOfA] > size[leaderOfB]) {
             arr[leaderOfB] = leaderOfA;
             size[leaderOfB]++;
         }
@@ -139,4 +139,4 @@ class Solution {
         }
         return count;
     }
-}// TC = O(N3)
+}
