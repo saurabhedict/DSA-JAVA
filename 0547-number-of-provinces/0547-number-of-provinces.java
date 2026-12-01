@@ -65,27 +65,72 @@
 
 
 
+// class Solution {
+//     public int find(int a, int[] arr){
+//         if(arr[a] == a) return a;
+//         int leaderOfA = arr[a];
+//         return find(leaderOfA, arr);
+//     }//O(n)
+//     public void union(int a, int b, int[] arr){
+//         int leaderOfA = find(a, arr);
+//         int leaderOfB = find(b, arr);
+//         //make B's leader to A
+//         arr[leaderOfB] = leaderOfA;
+//     }
+//     public int findCircleNum(int[][] isConnected) {
+//         int n = isConnected.length;
+//         int[] arr = new int[n+1];
+//         for(int i = 0; i<=n; i++) arr[i] = i;
+
+//         for(int i = 0; i<n; i++){
+//             for(int j = 0; j<n; j++){
+//               if(i == j) continue;
+//               if(isConnected[i][j] == 1) union(i+1, j+1, arr);
+//             }
+//         }
+//         int count  = 0;
+//         for(int i = 1; i<arr.length; i++){
+//              if(arr[i] == i) count++;
+//         }
+//         return count;
+//     }
+// }// TC = O(N3)
+
+
+
+
+
+
 class Solution {
     public int find(int a, int[] arr){
         if(arr[a] == a) return a;
         int leaderOfA = arr[a];
         return find(leaderOfA, arr);
-    }
-    public void union(int a, int b, int[] arr){
+    }//O(n)
+    public void union(int a, int b, int[] arr, int[] size){
         int leaderOfA = find(a, arr);
         int leaderOfB = find(b, arr);
-        //make B's leader to A
-        arr[leaderOfB] = leaderOfA;
+        if(size[leaderOfA] > leaderOfB) {
+            arr[leaderOfB] = leaderOfA;
+            size[leaderOfB]++;
+        }
+        else{
+            arr[leaderOfA] = leaderOfB;
+            size[leaderOfA]++;
+        }
+        
     }
     public int findCircleNum(int[][] isConnected) {
         int n = isConnected.length;
         int[] arr = new int[n+1];
+        int[] size = new int[n+1];
+        Arrays.fill(size, 1);
         for(int i = 0; i<=n; i++) arr[i] = i;
 
         for(int i = 0; i<n; i++){
             for(int j = 0; j<n; j++){
               if(i == j) continue;
-              if(isConnected[i][j] == 1) union(i+1, j+1, arr);
+              if(isConnected[i][j] == 1) union(i+1, j+1, arr, size);
             }
         }
         int count  = 0;
@@ -94,4 +139,4 @@ class Solution {
         }
         return count;
     }
-}
+}// TC = O(N3)
