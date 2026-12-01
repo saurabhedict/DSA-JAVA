@@ -87,7 +87,7 @@
 //               if(i == j) continue;
 //               if(isConnected[i][j] == 1) union(i+1, j+1, arr);
 //             }
-//         }
+//         }//O(n2)
 //         int count  = 0;
 //         for(int i = 1; i<arr.length; i++){
 //              if(arr[i] == i) count++;
@@ -101,12 +101,59 @@
 
 
 
+// class Solution {
+//     public int find(int a, int[] arr){
+//         if(arr[a] == a) return a;
+//         int leaderOfA = arr[a];
+//         return find(leaderOfA, arr);
+//     }//log(n)
+//     public void union(int a, int b, int[] arr, int[] size){
+//         int leaderOfA = find(a, arr);
+//         int leaderOfB = find(b, arr);
+//         if(size[leaderOfA] > size[leaderOfB]) {
+//             arr[leaderOfB] = leaderOfA;
+//             size[leaderOfA] += size[leaderOfB];
+//         }
+//         else{
+//             arr[leaderOfA] = leaderOfB;
+//             size[leaderOfB] += size[leaderOfA];
+//         }
+        
+//     } 
+//     public int findCircleNum(int[][] isConnected) {
+//         int n = isConnected.length;
+//         int[] arr = new int[n+1];
+//         int[] size = new int[n+1];
+//         Arrays.fill(size, 1);
+//         for(int i = 0; i<=n; i++) arr[i] = i;
+
+//         for(int i = 0; i<n; i++){
+//             for(int j = 0; j<n; j++){
+//               if(i == j) continue;
+//               if(isConnected[i][j] == 1) union(i+1, j+1, arr, size);
+//             }
+//         }//O(n2)
+//         int count  = 0;
+//         for(int i = 1; i<arr.length; i++){
+//              if(arr[i] == i) count++;
+//         }
+//         return count;
+//     }
+// } //O(n2*log(n))
+
+
+
+
+
+
+
+
 class Solution {
     public int find(int a, int[] arr){
         if(arr[a] == a) return a;
         int leaderOfA = arr[a];
-        return find(leaderOfA, arr);
-    }
+        return arr[a] = find(leaderOfA, arr);
+    }//log(n)
     public void union(int a, int b, int[] arr, int[] size){
         int leaderOfA = find(a, arr);
         int leaderOfB = find(b, arr);
@@ -119,7 +166,7 @@ class Solution {
             size[leaderOfB] += size[leaderOfA];
         }
         
-    }
+    } 
     public int findCircleNum(int[][] isConnected) {
         int n = isConnected.length;
         int[] arr = new int[n+1];
@@ -132,11 +179,11 @@ class Solution {
               if(i == j) continue;
               if(isConnected[i][j] == 1) union(i+1, j+1, arr, size);
             }
-        }
+        }//O(n2)
         int count  = 0;
         for(int i = 1; i<arr.length; i++){
              if(arr[i] == i) count++;
         }
         return count;
     }
-}
+} //O(n2*log(n))
