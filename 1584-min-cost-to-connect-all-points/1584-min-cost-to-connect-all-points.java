@@ -155,5 +155,5 @@ class Solution {
         return ans;
 
 }
-}//DSU :Kruskal Algorithm
+}//DSU :Kruskal Algorithm : O(n2*log(n))
 
