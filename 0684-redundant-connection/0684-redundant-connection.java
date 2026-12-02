@@ -25,7 +25,7 @@ class Solution {
         for(int[] arr : edges){
             int u = arr[0];
             int v = arr[1];
-            if(find(u, leader) ==find(v, leader)){
+            if(find(u, leader) == find(v, leader)){ //V. imp
                 ans[0] = u;
                 ans[1] = v;
                 break;
