@@ -25,9 +25,7 @@ class Solution {
         for(int[] arr : edges){
             int u = arr[0];
             int v = arr[1];
-            find(u, leader);
-            find(v, leader);
-            if(leader[u] == leader[v]){
+            if(find(u, leader) ==find(v, leader)){
                 ans[0] = u;
                 ans[1] = v;
                 break;
