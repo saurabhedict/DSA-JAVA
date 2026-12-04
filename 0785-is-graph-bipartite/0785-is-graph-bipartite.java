@@ -56,40 +56,40 @@
 
 
 
-class Solution {
-    public boolean DFS(int[][] graph, int[] visited, int i, int colour){
-        int n = visited.length;
-        visited[i] = colour;
+// class Solution {
+//     public boolean DFS(int[][] graph, int[] visited, int i, int colour){
+//         int n = visited.length;
+//         visited[i] = colour;
          
-        for(int j = 0; j<graph[i].length; j++){
-            int ele = graph[i][j];
-           if(visited[ele] == -1){
-             boolean result = false;
-             if(visited[i] == 0) result =  DFS(graph, visited, ele, 1);
-             else result =  DFS(graph, visited, ele, 0);
-             if(result == false) return false;
-           }
+//         for(int j = 0; j<graph[i].length; j++){
+//             int ele = graph[i][j];
+//            if(visited[ele] == -1){
+//              boolean result = false;
+//              if(visited[i] == 0) result =  DFS(graph, visited, ele, 1);
+//              else result =  DFS(graph, visited, ele, 0);
+//              if(result == false) return false;
+//            }
 
-           else{
-            if(visited[i] == visited[ele]) return false;
-           }
-        }
-        return true;
-    }
-    public boolean isBipartite(int[][] graph) {
-        int n = graph.length;
-        int[] visited = new int[n];
-        Arrays.fill(visited, -1);
+//            else{
+//             if(visited[i] == visited[ele]) return false;
+//            }
+//         }
+//         return true;
+//     }
+//     public boolean isBipartite(int[][] graph) {
+//         int n = graph.length;
+//         int[] visited = new int[n];
+//         Arrays.fill(visited, -1);
 
-         for(int i = 0; i<n; i++){
-            if(visited[i] == -1){
-                boolean result = DFS(graph, visited, i, 0);
-                if(result ==  false) return false;
-            }
-         }
-         return true;
-    }
-}
+//          for(int i = 0; i<n; i++){
+//             if(visited[i] == -1){
+//                 boolean result = DFS(graph, visited, i, 0);
+//                 if(result ==  false) return false;
+//             }
+//          }
+//          return true;
+//     }
+// }
 
 
 
@@ -126,4 +126,50 @@ class Solution {
 //          }
 //          return true;
 //     }
-// }
+// }//DFS
+
+
+
+
+
+
+class Solution {
+    public int find(int a, int[] leader){
+        if(leader[a] == a) return a;
+        return leader[a] = find(leader[a], leader);
+    }
+    public void union(int u, int v, int[] leader, int[] size, boolean[] parity){
+         int leaderU = find(u, leader);
+         int leaderV = find(v, leader);
+         if(size[leaderU] > size[leaderV]){
+            leader[leaderV] = leaderU;
+            size[leaderU] += size[leaderV];
+            parity[v] = !parity[u];
+         }
+         else{
+            leader[leaderU] = leaderV;
+            size[leaderV] += size[leaderU];
+            parity[u] = !parity[v];
+         }
+    }
+    public boolean isBipartite(int[][] graph) {
+    int n = graph.length;
+    int[] leader = new int[n];
+    for(int i = 0; i<n; i++) leader[i] = i;
+    int[] size = new int[n];
+    boolean[] parity = new boolean[n];
+    Arrays.fill(size, 1);
+    for(int i = 0; i<n; i++){
+        for(int j = 0; j<graph[i].length; j++){
+            int u = i, v = graph[i][j];
+            if(find(u, leader) == find(v, leader)){
+             // cycle detected
+             if(parity[u] == parity[v]) return false;
+            }
+            else union(u, v, leader, size, parity);
+        }
+    }
+    return true;
+
+    }
+}
