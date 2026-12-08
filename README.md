@@ -120,6 +120,7 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/saurabhedict/DSA-JAVA/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/saurabhedict/DSA-JAVA/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/saurabhedict/DSA-JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0445-add-two-numbers-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0445-add-two-numbers-ii) |
@@ -232,6 +233,7 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0085-maximal-rectangle](https://github.com/saurabhedict/DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -779,4 +781,8 @@ Learning DSA in java.
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
