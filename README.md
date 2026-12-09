@@ -13,6 +13,7 @@ Learning DSA in java.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/saurabhedict/DSA-JAVA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/saurabhedict/DSA-JAVA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/saurabhedict/DSA-JAVA/tree/master/0049-group-anagrams) |
+| [0063-unique-paths-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/saurabhedict/DSA-JAVA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/saurabhedict/DSA-JAVA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -235,6 +236,7 @@ Learning DSA in java.
 | ------- |
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/saurabhedict/DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -538,6 +540,7 @@ Learning DSA in java.
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/saurabhedict/DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/saurabhedict/DSA-JAVA/tree/master/0200-number-of-islands) |
