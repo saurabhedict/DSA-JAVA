@@ -125,6 +125,7 @@ Learning DSA in java.
 | [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/saurabhedict/DSA-JAVA/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/saurabhedict/DSA-JAVA/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0445-add-two-numbers-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0445-add-two-numbers-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/saurabhedict/DSA-JAVA/tree/master/0973-k-closest-points-to-origin) |
 | [1248-count-number-of-nice-subarrays](https://github.com/saurabhedict/DSA-JAVA/tree/master/1248-count-number-of-nice-subarrays) |
@@ -241,6 +242,7 @@ Learning DSA in java.
 | [0085-maximal-rectangle](https://github.com/saurabhedict/DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0337-house-robber-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0337-house-robber-iii) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
@@ -591,6 +593,7 @@ Learning DSA in java.
 | [0207-course-schedule](https://github.com/saurabhedict/DSA-JAVA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0547-number-of-provinces](https://github.com/saurabhedict/DSA-JAVA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
@@ -791,4 +794,12 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
