@@ -196,24 +196,53 @@
 
 
 
+// class Solution {
+//     public boolean isPerfectSquare(int n){
+//         int sqrt = (int)Math.sqrt(n);
+//         return (sqrt*sqrt == n);
+//     }
+//     public int solve(int n, int[] dp){
+//         if(dp[n] != -1) return dp[n];
+//         if(isPerfectSquare(n)) return 1;
+//         int min = n;
+//         for(int i = 1; i*i<=n; i++){
+//            int onePossibleResult =  solve(i*i, dp) + solve(n-i*i, dp);
+//            min = Math.min(min, onePossibleResult);
+//         }
+//         return dp[n] = min;
+//     }
+//     public int numSquares(int n) {
+//        int[] dp = new int[n+1];
+//        Arrays.fill(dp, -1);
+//        return solve(n, dp);
+//     } 
+// }
+
+
+
+
+
+
 class Solution {
     public boolean isPerfectSquare(int n){
         int sqrt = (int)Math.sqrt(n);
         return (sqrt*sqrt == n);
     }
-    public int solve(int n, int[] dp){
-        if(dp[n] != -1) return dp[n];
-        if(isPerfectSquare(n)) return 1;
-        int min = n;
-        for(int i = 1; i*i<=n; i++){
-           int onePossibleResult =  solve(i*i, dp) + solve(n-i*i, dp);
-           min = Math.min(min, onePossibleResult);
-        }
-        return dp[n] = min;
-    }
     public int numSquares(int n) {
        int[] dp = new int[n+1];
        Arrays.fill(dp, -1);
-       return solve(n, dp);
+
+       for(int i = 1; i<=n; i++){
+         if(isPerfectSquare(i)) dp[i] = 1;
+         else{
+            int min = i;
+            for(int j = 1; j<=i/2; j++){
+              int onePossibleResult = dp[j] + dp[i-j];
+              min = Math.min(min, onePossibleResult);
+            }
+            dp[i] = min;
+         }
+       }
+       return dp[n];
     } 
 }
