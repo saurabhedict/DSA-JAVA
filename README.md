@@ -35,6 +35,7 @@ Learning DSA in java.
 | [0283-move-zeroes](https://github.com/saurabhedict/DSA-JAVA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/saurabhedict/DSA-JAVA/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/saurabhedict/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
+| [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0427-construct-quad-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0427-construct-quad-tree) |
 | [0502-ipo](https://github.com/saurabhedict/DSA-JAVA/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0503-next-greater-element-ii) |
@@ -244,6 +245,7 @@ Learning DSA in java.
 | [0124-binary-tree-maximum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0337-house-robber-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0337-house-robber-iii) |
+| [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -798,8 +800,13 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+| [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
