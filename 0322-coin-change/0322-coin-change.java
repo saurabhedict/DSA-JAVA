@@ -44,4 +44,6 @@ class Solution {
         if(ans >= Integer.MAX_VALUE) return -1;
         return ans;
     }
-}
+} 
+
+//we can use target-sum(leetcode 494) offset concept here sldo, if we want to pass extra variable sum here.
