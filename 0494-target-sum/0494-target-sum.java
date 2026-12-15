@@ -25,9 +25,9 @@ class Solution {
             return 0;
         }
         if(dp[i][offset+sum] != -1) return dp[i][offset+sum];
-        int pick = solve(i+1, nums, target, sum+nums[i], dp, offset);
-        int skip = solve(i+1, nums, target, sum-nums[i], dp, offset);
-        return dp[i][offset+sum] = skip + pick;
+        int add = solve(i+1, nums, target, sum+nums[i], dp, offset);
+        int sub = solve(i+1, nums, target, sum-nums[i], dp, offset);
+        return dp[i][offset+sum] = add + sub;
     }
     public int findTargetSumWays(int[] nums, int target) {
         int n = nums.length;
