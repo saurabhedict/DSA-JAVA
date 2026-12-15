@@ -34,6 +34,7 @@ Learning DSA in java.
 | [0239-sliding-window-maximum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/saurabhedict/DSA-JAVA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/saurabhedict/DSA-JAVA/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/saurabhedict/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0427-construct-quad-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0427-construct-quad-tree) |
@@ -244,6 +245,7 @@ Learning DSA in java.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0337-house-robber-iii) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -597,6 +599,7 @@ Learning DSA in java.
 | [0226-invert-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/saurabhedict/DSA-JAVA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/saurabhedict/DSA-JAVA/tree/master/0743-network-delay-time) |
@@ -800,11 +803,13 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 ## 0-1 Knapsack
 |  |
 | ------- |
