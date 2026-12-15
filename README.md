@@ -38,6 +38,7 @@ Learning DSA in java.
 | [0347-top-k-frequent-elements](https://github.com/saurabhedict/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0427-construct-quad-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0427-construct-quad-tree) |
+| [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/saurabhedict/DSA-JAVA/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/saurabhedict/DSA-JAVA/tree/master/0560-subarray-sum-equals-k) |
@@ -248,6 +249,7 @@ Learning DSA in java.
 | [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0337-house-robber-iii) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -259,6 +261,7 @@ Learning DSA in java.
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/saurabhedict/DSA-JAVA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0113-path-sum-ii) |
+| [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 ## Recursion
 |  |
 | ------- |
@@ -805,6 +808,7 @@ Learning DSA in java.
 | [0279-perfect-squares](https://github.com/saurabhedict/DSA-JAVA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/saurabhedict/DSA-JAVA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -814,4 +818,5 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
