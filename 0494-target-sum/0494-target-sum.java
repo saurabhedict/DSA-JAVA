@@ -24,11 +24,9 @@ class Solution {
             if(sum == target) return 1;
             return 0;
         }
-        if(sum<0 && dp[i][offset+sum] != -1) return dp[i][offset+sum];
-        if(sum>=0 && dp[i][offset+sum] != -1) return dp[i][offset+sum];
+        if(dp[i][offset+sum] != -1) return dp[i][offset+sum];
         int pick = solve(i+1, nums, target, sum+nums[i], dp, offset);
         int skip = solve(i+1, nums, target, sum-nums[i], dp, offset);
-        if(sum<0) return dp[i][offset+sum] = skip + pick;
         return dp[i][offset+sum] = skip + pick;
     }
     public int findTargetSumWays(int[] nums, int target) {
