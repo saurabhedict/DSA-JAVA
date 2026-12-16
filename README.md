@@ -87,6 +87,7 @@ Learning DSA in java.
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/saurabhedict/DSA-JAVA/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/saurabhedict/DSA-JAVA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/saurabhedict/DSA-JAVA/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/saurabhedict/DSA-JAVA/tree/master/2786-visit-array-positions-to-maximize-score) |
 ## Two Pointers
 |  |
 | ------- |
@@ -255,6 +256,7 @@ Learning DSA in java.
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/saurabhedict/DSA-JAVA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/saurabhedict/DSA-JAVA/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/saurabhedict/DSA-JAVA/tree/master/2786-visit-array-positions-to-maximize-score) |
 ## Backtracking
 |  |
 | ------- |
