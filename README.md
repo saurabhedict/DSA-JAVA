@@ -228,6 +228,7 @@ Learning DSA in java.
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0402-remove-k-digits](https://github.com/saurabhedict/DSA-JAVA/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/saurabhedict/DSA-JAVA/tree/master/0424-longest-repeating-character-replacement) |
+| [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0567-permutation-in-string) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -252,6 +253,7 @@ Learning DSA in java.
 | [0337-house-robber-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0337-house-robber-iii) |
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
