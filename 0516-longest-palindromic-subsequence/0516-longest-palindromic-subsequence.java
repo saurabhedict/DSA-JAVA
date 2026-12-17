@@ -42,7 +42,7 @@
 
 
 
-
+//Method 2 : reverse the String
 class Solution {
     public int solve(int i, int j, StringBuilder a, StringBuilder b, int[][] dp){
         if(i<0 || j<0) return 0;
