@@ -230,6 +230,7 @@ Learning DSA in java.
 | [0424-longest-repeating-character-replacement](https://github.com/saurabhedict/DSA-JAVA/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0567-permutation-in-string) |
+| [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
@@ -255,6 +256,7 @@ Learning DSA in java.
 | [0416-partition-equal-subset-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
+| [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
@@ -830,5 +832,6 @@ Learning DSA in java.
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
