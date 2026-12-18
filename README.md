@@ -223,6 +223,7 @@ Learning DSA in java.
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/saurabhedict/DSA-JAVA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/saurabhedict/DSA-JAVA/tree/master/0049-group-anagrams) |
+| [0072-edit-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/saurabhedict/DSA-JAVA/tree/master/0076-minimum-window-substring) |
 | [0242-valid-anagram](https://github.com/saurabhedict/DSA-JAVA/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -247,6 +248,7 @@ Learning DSA in java.
 | [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0064-minimum-path-sum) |
+| [0072-edit-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/saurabhedict/DSA-JAVA/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0124-binary-tree-maximum-path-sum) |
