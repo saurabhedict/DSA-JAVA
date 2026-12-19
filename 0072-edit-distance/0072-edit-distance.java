@@ -70,17 +70,42 @@ class Solution {
         if(n ==0 && m == 0) return 0;
         if(n == 0) return m;
         if(m == 0) return n;
-        int[][] dp = new int[n+1][m+1];
-        for(int i = 1; i<=n; i++) {
-            for(int j = 1; j<=m; j++){
-                int p = (j<=1) ? i-1 : (i<=1) ? j-1 : dp[i-1][j-1];
-                int q = (j<=1) ? i-1 : dp[i][j-1];
-                int r = (i<=1) ? j-1 : dp[i-1][j];
-                if(a.charAt(i-1) == b.charAt(j-1)) dp[i][j] = p;
+        int[][] dp = new int[n][m];
+        for(int i = 0; i<n; i++) {
+            for(int j = 0; j<m; j++){
+                int p = (i<=0 && j<=0) ? 0 : (j<=0) ? i : (i<=0) ? j : dp[i-1][j-1];
+                int q = (j<=0) ? i : dp[i][j-1];
+                int r = (i<=0) ? j : dp[i-1][j];
+                if(a.charAt(i) == b.charAt(j)) dp[i][j] = p;
                 else dp[i][j] = 1 + Math.min(p, Math.min(r, q));
             }
             }
         
-         return dp[n][m];
+         return dp[n-1][m-1];
     }
 }
+
+
+
+
+// class Solution {
+//     public int minDistance(String a, String b) {
+//         int n = a.length();
+//         int m = b.length();
+//         if(n ==0 && m == 0) return 0;
+//         if(n == 0) return m;
+//         if(m == 0) return n;
+//         int[][] dp = new int[n+1][m+1];
+//         for(int i = 1; i<=n; i++) {
+//             for(int j = 1; j<=m; j++){
+//                 int p = (j<=1) ? i-1 : (i<=1) ? j-1 : dp[i-1][j-1];
+//                 int q = (j<=1) ? i-1 : dp[i][j-1];
+//                 int r = (i<=1) ? j-1 : dp[i-1][j];
+//                 if(a.charAt(i-1) == b.charAt(j-1)) dp[i][j] = p;
+//                 else dp[i][j] = 1 + Math.min(p, Math.min(r, q));
+//             }
+//             }
+        
+//          return dp[n][m];
+//     }
+// }
