@@ -147,7 +147,7 @@ class Solution {
                 if(a.charAt(i-1) == b.charAt(j-1)) dp[1][j] = 1 +  dp[0][j-1];
                 else dp[1][j] = Math.max(dp[0][j],dp[1][j-1]);
             }
-            for(int j = 0; j<=m; j++){
+            for(int j = 1; j<=m; j++){
                dp[0][j] = dp[1][j];
             }
         }
