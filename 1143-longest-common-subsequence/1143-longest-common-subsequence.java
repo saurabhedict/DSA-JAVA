@@ -72,8 +72,6 @@
 
 
 
-
-
 // class Solution {
 //     public int solve(int i, int j, StringBuilder a, StringBuilder b, int[][] dp){
 //         if(i<0 || j<0) return 0;
@@ -105,7 +103,7 @@
 //         int n = a.length(), m = b.length();
 //         int[][] dp = new int[n][m];
 //         for(int i = 0; i<n; i++){
-//             for(int j = 0; j<m; j++){
+//            for(int j = 0; j<m; j++){
 //                 int p = (i>0 && j>0) ? dp[i-1][j-1] : 0;
 //                 int q = (i>0) ? dp[i-1][j] : 0;
 //                 int r = (j>0) ? dp[i][j-1] : 0;
@@ -120,17 +118,39 @@
 
 
 
-//Tabulation : M2
+// //Tabulation : M2 : Without using Tenary Operators
+// class Solution {
+//     public int longestCommonSubsequence(String a, String b) {
+//         int n = a.length(), m = b.length();
+//         int[][] dp = new int[n+1][m+1];
+//         for(int i = 1; i<n+1; i++){
+//             for(int j = 1; j<m+1; j++){
+//                 if(a.charAt(i-1) == b.charAt(j-1)) dp[i][j] = 1 +  dp[i-1][j-1];
+//                 else dp[i][j] = Math.max(dp[i-1][j],dp[i][j-1]);
+//             }
+//         }
+//         return dp[n][m];
+//     }
+// }
+
+
+
+
+
+//Tabulation : M2 : Space Optmization
 class Solution {
     public int longestCommonSubsequence(String a, String b) {
         int n = a.length(), m = b.length();
-        int[][] dp = new int[n+1][m+1];
+        int[][] dp = new int[2][m+1];
         for(int i = 1; i<n+1; i++){
             for(int j = 1; j<m+1; j++){
-                if(a.charAt(i-1) == b.charAt(j-1)) dp[i][j] = 1 +  dp[i-1][j-1];
-                else dp[i][j] = Math.max(dp[i-1][j],dp[i][j-1]);
+                if(a.charAt(i-1) == b.charAt(j-1)) dp[1][j] = 1 +  dp[0][j-1];
+                else dp[1][j] = Math.max(dp[0][j],dp[1][j-1]);
+            }
+            for(int j = 0; j<=m; j++){
+               dp[0][j] = dp[1][j];
             }
         }
-        return dp[n][m];
+        return dp[1][m];
     }
 }
