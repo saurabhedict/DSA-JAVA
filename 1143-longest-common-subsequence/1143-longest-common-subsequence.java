@@ -158,7 +158,7 @@
 
 
 
-//Tabulation : M2 : Without using Tenary Operators :
+//Tabulation : M2 : Without using Tenary Operators :print the LCS
 class Solution {
     public int longestCommonSubsequence(String a, String b) {
         int n = a.length(), m = b.length();
