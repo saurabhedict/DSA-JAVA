@@ -74,24 +74,45 @@
 
 
 
+// class Solution {
+//     public int solve(int i, int j, StringBuilder a, StringBuilder b, int[][] dp){
+//         if(i<0 || j<0) return 0;
+//         if(dp[i][j] != -1) return dp[i][j];
+//         if(a.charAt(i) ==  b.charAt(j)) return dp[i][j] = 1 + solve(i-1, j-1, a, b, dp);
+//         else return dp[i][j] = Math.max(solve(i-1, j, a, b, dp), solve(i, j-1, a, b, dp));
+//     }
+//     public int longestCommonSubsequence(String text1, String text2) {
+//         StringBuilder a = new StringBuilder(text1);
+//         StringBuilder b = new StringBuilder(text2);
+//         int n1 = a.length(), n2 = b.length();
+//         int[][] dp = new int[n1][n2];
+//         for(int i = 0; i<n1; i++){
+//             for(int j = 0; j<n2; j++){
+//                 dp[i][j] = -1;
+//             }
+//         }
+//         int ans = solve(n1-1, n2-1, a, b, dp); // i--> index of a && j--> index of b
+//         return ans;
+//     }
+// }
+
+
+
+
+
 class Solution {
-    public int solve(int i, int j, StringBuilder a, StringBuilder b, int[][] dp){
-        if(i<0 || j<0) return 0;
-        if(dp[i][j] != -1) return dp[i][j];
-        if(a.charAt(i) ==  b.charAt(j)) return dp[i][j] = 1 + solve(i-1, j-1, a, b, dp);
-        else return dp[i][j] = Math.max(solve(i-1, j, a, b, dp), solve(i, j-1, a, b, dp));
-    }
-    public int longestCommonSubsequence(String text1, String text2) {
-        StringBuilder a = new StringBuilder(text1);
-        StringBuilder b = new StringBuilder(text2);
-        int n1 = a.length(), n2 = b.length();
-        int[][] dp = new int[n1][n2];
-        for(int i = 0; i<n1; i++){
-            for(int j = 0; j<n2; j++){
-                dp[i][j] = -1;
+    public int longestCommonSubsequence(String a, String b) {
+        int n = a.length(), m = b.length();
+        int[][] dp = new int[n][m];
+        for(int i = 0; i<n; i++){
+            for(int j = 0; j<m; j++){
+                int p = (i>0 && j>0) ? dp[i-1][j-1] : 0;
+                int q = (i>0) ? dp[i-1][j] : 0;
+                int r = (j>0) ? dp[i][j-1] : 0;
+                if(a.charAt(i) == b.charAt(j)) dp[i][j] = 1 + p;
+                else dp[i][j] = Math.max(q,r);
             }
         }
-        int ans = solve(n1-1, n2-1, a, b, dp); // i--> index of a && j--> index of b
-        return ans;
+        return dp[n-1][m-1];
     }
 }
