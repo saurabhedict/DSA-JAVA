@@ -234,6 +234,7 @@ Learning DSA in java.
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/saurabhedict/DSA-JAVA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1405-longest-happy-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1405-longest-happy-string) |
@@ -261,6 +262,7 @@ Learning DSA in java.
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
+| [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/saurabhedict/DSA-JAVA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saurabhedict/DSA-JAVA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -835,5 +837,6 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
