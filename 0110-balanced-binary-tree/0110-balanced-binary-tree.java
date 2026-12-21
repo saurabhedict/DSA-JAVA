@@ -28,7 +28,7 @@ class Solution {
         int leftLevel = level(root.left, map);
         int rightLevel = level(root.right, map);
         int myLevel =  1 + Math.max(leftLevel, rightLevel);
-        map.put(root, 1 + Math.max(leftLevel, rightLevel));
+        map.put(root, myLevel);
         return map.get(root);
     }
     public boolean Balanced(TreeNode root, HashMap<TreeNode, Integer> map){
