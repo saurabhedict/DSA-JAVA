@@ -91,20 +91,41 @@
 
 
 
+// class Solution {
+//     int maxDia;
+//     public int level(TreeNode root){
+//         if(root == null) return 0;
+//         int lefetLevel = level(root.left);
+//         int rightLevel = level(root.right);
+//         int myDia = lefetLevel + rightLevel;
+//         maxDia = Math.max(myDia, maxDia);
+//         int myLevel = 1 + Math.max(lefetLevel, rightLevel);
+//         return myLevel;
+//     }
+//     public int diameterOfBinaryTree(TreeNode root) {
+//         maxDia = 0;
+//         level(root);
+//         return maxDia;
+//     }
+// }
+
+
+
+
+
 class Solution {
-    int maxDia;
-    public int level(TreeNode root){
+    public int level(TreeNode root, int[] arr){
         if(root == null) return 0;
-        int lefetLevel = level(root.left);
-        int rightLevel = level(root.right);
-        int myDia = lefetLevel + rightLevel;
-        maxDia = Math.max(myDia, maxDia);
+        int lefetLevel = level(root.left, arr);
+        int rightLevel = level(root.right, arr);
+        int myDia = lefetLevel + rightLevel;//particular root's gets stored
+        arr[0] = Math.max(myDia, arr[0]); //then i compared with previous roots Diameter and store the max. one
         int myLevel = 1 + Math.max(lefetLevel, rightLevel);
         return myLevel;
     }
     public int diameterOfBinaryTree(TreeNode root) {
-        maxDia = 0;
-        level(root);
-        return maxDia;
+        int[] arr = new int[1];
+        level(root, arr);
+        return arr[0];
     }
 }
