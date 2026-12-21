@@ -12,20 +12,36 @@
  *         this.right = right;
  *     }
  * }
- */
+//  */
+
+
+// class Solution {
+//     public int level(TreeNode root){
+//         if(root == null) return 0;
+//         int lefetLevel = level(root.left);
+//         int rightLevel = level(root.right);
+//         return 1 + Math.max(lefetLevel, rightLevel);
+//     }
+//     public int diameterOfBinaryTree(TreeNode root) {
+//         int myDia = level(root.left) + level(root.right);
+//         return myDia;
+//     }
+// }
+
+
+
 class Solution {
     public int level(TreeNode root){
         if(root == null) return 0;
-        int left = level(root.left);
-        int right = level(root.right);
-        return 1 + Math.max(left,right);
+        int lefetLevel = level(root.left);
+        int rightLevel = level(root.right);
+        return 1 + Math.max(lefetLevel, rightLevel);
     }
     public int diameterOfBinaryTree(TreeNode root) {
         if(root == null) return 0;
-        if(root.left == null && root.right == null) return 0;
-        int current = level(root.left) + level(root.right);
-        int left = diameterOfBinaryTree(root.left);
-        int right = diameterOfBinaryTree(root.right);
-        return Math.max(current, Math.max(left, right));
+        int myDia = level(root.left) + level(root.right);
+        int rightDia = diameterOfBinaryTree(root.left);
+        int leftDia = diameterOfBinaryTree(root.right);
+        return Math.max(myDia, Math.max(rightDia, leftDia));
     }
 }
