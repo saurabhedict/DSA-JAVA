@@ -100,6 +100,7 @@ Learning DSA in java.
 | [0283-move-zeroes](https://github.com/saurabhedict/DSA-JAVA/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/saurabhedict/DSA-JAVA/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0567-permutation-in-string) |
+| [0647-palindromic-substrings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/saurabhedict/DSA-JAVA/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/saurabhedict/DSA-JAVA/tree/master/0876-middle-of-the-linked-list) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/saurabhedict/DSA-JAVA/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -232,6 +233,7 @@ Learning DSA in java.
 | [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
+| [0647-palindromic-substrings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0647-palindromic-substrings) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
@@ -260,6 +262,7 @@ Learning DSA in java.
 | [0494-target-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/0494-target-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
+| [0647-palindromic-substrings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0647-palindromic-substrings) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
