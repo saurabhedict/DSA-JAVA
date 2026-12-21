@@ -38,9 +38,13 @@ class Solution {
         if(Math.abs(lefetLevel - rightLevel) <= 1) return true;
         else return false;
     }
-    public boolean isBalanced(TreeNode root) {
+    public boolean solve(TreeNode root,HashMap<TreeNode, Integer> map) {
+        if(root == null) return true;
+        return Balanced(root, map) && solve(root.left, map) && solve(root.right, map);
+    }
+     public boolean isBalanced(TreeNode root) {
         if(root == null) return true;
         HashMap<TreeNode, Integer> map = new HashMap<>();
-        return Balanced(root, map) && isBalanced(root.left) && isBalanced(root.right);
+        return solve(root, map);
     }
 }
