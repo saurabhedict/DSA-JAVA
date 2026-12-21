@@ -67,20 +67,24 @@
 
 
 class Solution {
-    public int level(TreeNode root){
+    public int level(TreeNode root, HashMap<TreeNode,Integer> map){
         if(root == null) return 0;
-        int lefetLevel = level(root.left);
-        int rightLevel = level(root.right);
-        return 1 + Math.max(lefetLevel, rightLevel);
+        if(map.containsKey(root)) return map.get(root);
+        int lefetLevel = level(root.left, map);
+        int rightLevel = level(root.right, map);
+        int myLevel = 1 + Math.max(lefetLevel, rightLevel);
+        map.put(root, myLevel);
+        return map.get(root);
     }
-    public int diameter(TreeNode root) {
+    public int diameter(TreeNode root, HashMap<TreeNode,Integer> map) {
         if(root == null) return 0;
-        int myDia = level(root.left) + level(root.right);
-        int rightDia = diameter(root.left);
-        int leftDia = diameter(root.right);
+        int myDia = level(root.left, map) + level(root.right, map);
+        int rightDia = diameter(root.left, map);
+        int leftDia = diameter(root.right, map);
         return Math.max(myDia, Math.max(rightDia, leftDia));
     }
     public int diameterOfBinaryTree(TreeNode root) {
-        return diameter(root);
+        HashMap<TreeNode,Integer> map = new HashMap<>();
+        return diameter(root, map);
     }
 }
