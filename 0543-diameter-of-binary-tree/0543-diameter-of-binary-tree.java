@@ -66,25 +66,45 @@
 
 
 
+// class Solution {
+//     public int level(TreeNode root, HashMap<TreeNode,Integer> map){
+//         if(root == null) return 0;
+//         if(map.containsKey(root)) return map.get(root);
+//         int lefetLevel = level(root.left, map);
+//         int rightLevel = level(root.right, map);
+//         int myLevel = 1 + Math.max(lefetLevel, rightLevel);
+//         map.put(root, myLevel);
+//         return map.get(root);
+//     }
+//     public int diameter(TreeNode root, HashMap<TreeNode,Integer> map) {
+//         if(root == null) return 0;
+//         int myDia = level(root.left, map) + level(root.right, map);
+//         int rightDia = diameter(root.left, map);
+//         int leftDia = diameter(root.right, map);
+//         return Math.max(myDia, Math.max(rightDia, leftDia));
+//     }
+//     public int diameterOfBinaryTree(TreeNode root) {
+//         HashMap<TreeNode,Integer> map = new HashMap<>();
+//         return diameter(root, map);
+//     }
+// }
+
+
+
 class Solution {
-    public int level(TreeNode root, HashMap<TreeNode,Integer> map){
+    int maxDia;
+    public int level(TreeNode root){
         if(root == null) return 0;
-        if(map.containsKey(root)) return map.get(root);
-        int lefetLevel = level(root.left, map);
-        int rightLevel = level(root.right, map);
+        int lefetLevel = level(root.left);
+        int rightLevel = level(root.right);
+        int myDia = lefetLevel + rightLevel;
+        maxDia = Math.max(myDia, maxDia);
         int myLevel = 1 + Math.max(lefetLevel, rightLevel);
-        map.put(root, myLevel);
-        return map.get(root);
-    }
-    public int diameter(TreeNode root, HashMap<TreeNode,Integer> map) {
-        if(root == null) return 0;
-        int myDia = level(root.left, map) + level(root.right, map);
-        int rightDia = diameter(root.left, map);
-        int leftDia = diameter(root.right, map);
-        return Math.max(myDia, Math.max(rightDia, leftDia));
+        return myLevel;
     }
     public int diameterOfBinaryTree(TreeNode root) {
-        HashMap<TreeNode,Integer> map = new HashMap<>();
-        return diameter(root, map);
+        maxDia = 0;
+        level(root);
+        return maxDia;
     }
 }
