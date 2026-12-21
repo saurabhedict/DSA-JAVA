@@ -15,23 +15,21 @@
  */
 class Solution {
     int maxSum;
-    public int solve(TreeNode root){
+    public int lineSum(TreeNode root){
         if(root == null) return 0;
+        int rootVal = root.val;
+        int leftVal = lineSum(root.left);
+        int rightVal = lineSum(root.right);
 
-        int left = solve(root.left);
-        int right = solve(root.right);
-        
-        int combintionOfThree = left + right + root.val;
-        int BestIsAnyOne = Math.max(left, right) + root.val; //from of left or right
-        int rootIsBest  = root.val;
-        maxSum = Math.max(maxSum, Math.max(combintionOfThree, Math.max(BestIsAnyOne, rootIsBest)));
-
-
-        return Math.max(BestIsAnyOne, rootIsBest);
+        int rootBest = rootVal;
+        int oneIsBest =rootVal + Math.max(leftVal, rightVal);
+        int combinationOfThree = rootVal + leftVal + rightVal;
+        maxSum = Math.max(maxSum, Math.max(rootBest, Math.max(oneIsBest, combinationOfThree)));
+        return Math.max(rootBest, oneIsBest);
     }
     public int maxPathSum(TreeNode root) {
         maxSum = Integer.MIN_VALUE;
-        solve(root);
+        lineSum(root);
         return maxSum;
     }
 }
