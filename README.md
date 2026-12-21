@@ -91,6 +91,7 @@ Learning DSA in java.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/saurabhedict/DSA-JAVA/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/saurabhedict/DSA-JAVA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/saurabhedict/DSA-JAVA/tree/master/0027-remove-element) |
 | [0142-linked-list-cycle-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0142-linked-list-cycle-ii) |
@@ -219,6 +220,7 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/saurabhedict/DSA-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/saurabhedict/DSA-JAVA/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/saurabhedict/DSA-JAVA/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/saurabhedict/DSA-JAVA/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
@@ -247,6 +249,7 @@ Learning DSA in java.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/saurabhedict/DSA-JAVA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/saurabhedict/DSA-JAVA/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/saurabhedict/DSA-JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/saurabhedict/DSA-JAVA/tree/master/0063-unique-paths-ii) |
@@ -842,4 +845,8 @@ Learning DSA in java.
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/saurabhedict/DSA-JAVA/tree/master/1143-longest-common-subsequence) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/saurabhedict/DSA-JAVA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
