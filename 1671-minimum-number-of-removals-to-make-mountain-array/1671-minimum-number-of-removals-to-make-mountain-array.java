@@ -13,7 +13,7 @@ class Solution {
                 }
             }
             left[i] = Len + 1;
-        }
+        }//Lowest increasing Subsequence(LIS) from left
         for(int i = n-2; i>=0; i--){
             int Len = 0;
             for(int j = n-1; j>i; j--){
@@ -22,7 +22,7 @@ class Solution {
                 }
             }
             right[i] = Len + 1;
-        }
+        } //Lowest decreasing Subsequesnce(LDS) from right
         int maxReq = -1;
         for(int i = 0; i<n; i++){
             left[i]--;
