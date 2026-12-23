@@ -100,7 +100,7 @@ class Solution {
         for(int i = 1; i<m+1; i++){
             arr[i] = cuts[i-1];
         }
-        Arrays.sort(arr);
+        Arrays.sort(arr); // gives the validation for j-i == 1
         int[][] dp = new int[m+2][m+2];
         for(int i = 0; i<m+2; i++){
             for(int j = 0; j<m+2; j++){
