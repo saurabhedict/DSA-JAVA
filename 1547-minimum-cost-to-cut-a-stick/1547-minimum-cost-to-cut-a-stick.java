@@ -47,8 +47,42 @@
 
 
 
+// class Solution {
+//     public int cost(int i, int j, int[] arr, int[][] dp){
+//         int minCost = Integer.MAX_VALUE;
+//         int n = arr[j] - arr[i];
+//         if(dp[i][j] != -1) return dp[i][j];
+//         for(int k= 0; k<arr.length; k++){
+//             if(arr[k] >= arr[j] || arr[k] <= arr[i]) continue;
+//             int sum = cost(i, k, arr, dp) + cost(k, j, arr, dp) + n;
+//             minCost = Math.min(minCost, sum);
+//         }
+//         if(minCost == Integer.MAX_VALUE) return dp[i][j] = 0;
+//         return dp[i][j] = minCost;
+//     }
+//     public int minCost(int n, int[] cuts) {
+//         int[] arr = new int[cuts.length+2];
+//         arr[0] = 0; arr[arr.length-1] = n;
+//         for(int i = 1; i<arr.length-1; i++){
+//             arr[i] = cuts[i-1];
+//         }
+//         int[][] dp = new int[arr.length][arr.length];
+//         for(int i = 0; i<arr.length; i++){
+//             for(int j = 0; j<arr.length; j++){
+//                 dp[i][j] = -1;
+//             }
+//         }
+//         int ans = cost(0, arr.length-1, arr, dp);
+//         return ans;
+//     }
+// }
+
+
+
+
 class Solution {
     public int cost(int i, int j, int[] arr, int[][] dp){
+        if(j-i == 1) return 0;
         int minCost = Integer.MAX_VALUE;
         int n = arr[j] - arr[i];
         if(dp[i][j] != -1) return dp[i][j];
@@ -57,22 +91,23 @@ class Solution {
             int sum = cost(i, k, arr, dp) + cost(k, j, arr, dp) + n;
             minCost = Math.min(minCost, sum);
         }
-        if(minCost == Integer.MAX_VALUE) return dp[i][j] = 0;
         return dp[i][j] = minCost;
     }
     public int minCost(int n, int[] cuts) {
-        int[] arr = new int[cuts.length+2];
-        arr[0] = 0; arr[arr.length-1] = n;
-        for(int i = 1; i<arr.length-1; i++){
+        int m = cuts.length;
+        int[] arr = new int[m+2];
+        arr[0] = 0; arr[m+1] = n;
+        for(int i = 1; i<m+1; i++){
             arr[i] = cuts[i-1];
         }
-        int[][] dp = new int[arr.length][arr.length];
-        for(int i = 0; i<arr.length; i++){
-            for(int j = 0; j<arr.length; j++){
+        Arrays.sort(arr);
+        int[][] dp = new int[m+2][m+2];
+        for(int i = 0; i<m+2; i++){
+            for(int j = 0; j<m+2; j++){
                 dp[i][j] = -1;
             }
         }
-        int ans = cost(0, arr.length-1, arr, dp);
+        int ans = cost(0, m+1, arr, dp);
         return ans;
     }
 }
