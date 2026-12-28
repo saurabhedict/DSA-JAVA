@@ -21,12 +21,13 @@ class Node {
 class Solution {
     public void BFS(Node node, HashMap<Node, Node> map){
        Queue<Node> q = new LinkedList<>();
-       for(Node n : node.neighbors){
-           Node p = new Node(n.val);
-           map.put(n, p);
-           map.get(node).neighbors.add(p);
-           q.add(n);
-       }
+       q.add(node);
+    //    for(Node n : node.neighbors){
+    //        Node p = new Node(n.val);
+    //        map.put(n, p);
+    //        map.get(node).neighbors.add(p);
+    //        q.add(n);
+    //    }
        while(!q.isEmpty()){
           Node front = q.remove();
            for(Node n : front.neighbors){
