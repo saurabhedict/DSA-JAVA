@@ -47,6 +47,7 @@ Learning DSA in java.
 | [0621-task-scheduler](https://github.com/saurabhedict/DSA-JAVA/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/saurabhedict/DSA-JAVA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/saurabhedict/DSA-JAVA/tree/master/0658-find-k-closest-elements) |
+| [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/saurabhedict/DSA-JAVA/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/saurabhedict/DSA-JAVA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/saurabhedict/DSA-JAVA/tree/master/0706-design-hashmap) |
@@ -487,6 +488,7 @@ Learning DSA in java.
 | [0547-number-of-provinces](https://github.com/saurabhedict/DSA-JAVA/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/saurabhedict/DSA-JAVA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/saurabhedict/DSA-JAVA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -599,6 +601,7 @@ Learning DSA in java.
 | [0200-number-of-islands](https://github.com/saurabhedict/DSA-JAVA/tree/master/0200-number-of-islands) |
 | [0427-construct-quad-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/saurabhedict/DSA-JAVA/tree/master/0463-island-perimeter) |
+| [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [1631-path-with-minimum-effort](https://github.com/saurabhedict/DSA-JAVA/tree/master/1631-path-with-minimum-effort) |
 ## Range Minimum/Maximum Query
 |  |
@@ -651,6 +654,7 @@ Learning DSA in java.
 | [0463-island-perimeter](https://github.com/saurabhedict/DSA-JAVA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/saurabhedict/DSA-JAVA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/saurabhedict/DSA-JAVA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/saurabhedict/DSA-JAVA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -761,6 +765,7 @@ Learning DSA in java.
 | [0200-number-of-islands](https://github.com/saurabhedict/DSA-JAVA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/saurabhedict/DSA-JAVA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/saurabhedict/DSA-JAVA/tree/master/0785-is-graph-bipartite) |
 | [1584-min-cost-to-connect-all-points](https://github.com/saurabhedict/DSA-JAVA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/saurabhedict/DSA-JAVA/tree/master/1631-path-with-minimum-effort) |
