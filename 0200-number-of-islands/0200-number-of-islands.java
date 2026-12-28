@@ -1,22 +1,74 @@
+// class Solution {
+//     public void DFS(char[][] grid, boolean[][] visited, int i, int j){
+//         int n = grid.length;
+//         int m = grid[0].length;
+//         visited[i][j] = true;
+//         int row = i;
+//         int col = j;
+
+//         if(row-1 >= 0 && grid[row-1][col] == '1' && visited[row-1][col] == false){
+//           DFS(grid, visited, row-1, col);
+//         }
+//         if(col-1 >= 0 && grid[row][col-1] == '1' && visited[row][col-1] == false){
+//           DFS(grid, visited, row, col-1);
+//         }
+//         if(row+1 < n && grid[row+1][col] == '1' && visited[row+1][col] == false){
+//           DFS(grid, visited, row+1, col);
+//         }
+//         if(col+1 < m && grid[row][col+1] == '1' && visited[row][col+1] == false){
+//           DFS(grid, visited, row, col+1);
+//         }
+//     }
+//     public int numIslands(char[][] grid) {
+//         int n = grid.length;
+//         int m = grid[0].length;
+//         boolean[][] visited = new boolean[n][m];
+//         int count = 0;
+//         for(int i = 0; i<n; i++){
+//             for(int j = 0; j<m; j++){
+//                 if(grid[i][j] == '1' && visited[i][j] == false){
+//                     DFS(grid, visited, i, j);
+//                     count++;
+//                 }
+//             }
+//         }
+//         return count;
+//     }
+// }
+
+
+
 class Solution {
-    public void DFS(char[][] grid, boolean[][] visited, int i, int j){
+    public class Pair{
+        int row;
+        int col;
+        Pair(int row, int col){
+            this.row = row;
+            this.col = col;
+        }
+    }
+    public void DFS(char[][] grid, boolean[][] visited, Pair p){
         int n = grid.length;
         int m = grid[0].length;
-        visited[i][j] = true;
-        int row = i;
-        int col = j;
+        int row = p.row;
+        int col = p.col;
+        visited[row][col] = true;
 
         if(row-1 >= 0 && grid[row-1][col] == '1' && visited[row-1][col] == false){
-          DFS(grid, visited, row-1, col);
+          Pair cell = new Pair(row-1, col);
+          DFS(grid, visited, cell);
         }
         if(col-1 >= 0 && grid[row][col-1] == '1' && visited[row][col-1] == false){
-          DFS(grid, visited, row, col-1);
+          Pair cell = new Pair(row, col-1);  
+          DFS(grid, visited, cell);
         }
         if(row+1 < n && grid[row+1][col] == '1' && visited[row+1][col] == false){
-          DFS(grid, visited, row+1, col);
+          Pair cell = new Pair(row+1, col);   
+          DFS(grid, visited, cell);
         }
         if(col+1 < m && grid[row][col+1] == '1' && visited[row][col+1] == false){
-          DFS(grid, visited, row, col+1);
+          Pair cell = new Pair(row, col+1);  
+          DFS(grid, visited, cell);
         }
     }
     public int numIslands(char[][] grid) {
@@ -27,7 +79,8 @@ class Solution {
         for(int i = 0; i<n; i++){
             for(int j = 0; j<m; j++){
                 if(grid[i][j] == '1' && visited[i][j] == false){
-                    DFS(grid, visited, i, j);
+                    Pair p = new Pair(i, j);
+                    DFS(grid, visited, p);
                     count++;
                 }
             }
