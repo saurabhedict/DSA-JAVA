@@ -95,6 +95,7 @@ Learning DSA in java.
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/saurabhedict/DSA-JAVA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/saurabhedict/DSA-JAVA/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/saurabhedict/DSA-JAVA/tree/master/2786-visit-array-positions-to-maximize-score) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saurabhedict/DSA-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -740,6 +741,7 @@ Learning DSA in java.
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/saurabhedict/DSA-JAVA/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/saurabhedict/DSA-JAVA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/saurabhedict/DSA-JAVA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/saurabhedict/DSA-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quickselect
 |  |
 | ------- |
