@@ -6,10 +6,10 @@ class Solution {
             if(lights[i] == 0) continue;
             int from = Math.max(0, i-lights[i]);
             int to = Math.min(n-1, i+lights[i]);
-            arr[from]++;
-            arr[to+1]--;
+            arr[from]++; //V. imp
+            arr[to+1]--; // V. imp
         }//O(n)
-        for(int i = 1; i<n; i++){
+        for(int i = 1; i<=n; i++){
              arr[i] += arr[i-1];
         }//O(n)
         
