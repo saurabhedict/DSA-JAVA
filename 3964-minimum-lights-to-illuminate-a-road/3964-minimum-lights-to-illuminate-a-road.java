@@ -9,10 +9,12 @@ class Solution {
             arr[from]++; //V. imp
             arr[to+1]--; // V. imp
         }//O(n)
+
         for(int i = 1; i<=n; i++){
              arr[i] += arr[i-1];
         }//O(n)
-        
+        //Simple intuition: Prefix sum har index par batata hai ki kitni lights us index ko cover kar rahi hain.
+
         int i = 0;
         int j = i+1;
         int count = 0;
