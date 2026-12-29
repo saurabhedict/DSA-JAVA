@@ -62,6 +62,7 @@ Learning DSA in java.
 | [0950-reveal-cards-in-increasing-order](https://github.com/saurabhedict/DSA-JAVA/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saurabhedict/DSA-JAVA/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/saurabhedict/DSA-JAVA/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/saurabhedict/DSA-JAVA/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/saurabhedict/DSA-JAVA/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/saurabhedict/DSA-JAVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/saurabhedict/DSA-JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -605,6 +606,7 @@ Learning DSA in java.
 | [0427-construct-quad-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/0427-construct-quad-tree) |
 | [0463-island-perimeter](https://github.com/saurabhedict/DSA-JAVA/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/saurabhedict/DSA-JAVA/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/saurabhedict/DSA-JAVA/tree/master/1631-path-with-minimum-effort) |
 ## Range Minimum/Maximum Query
 |  |
@@ -664,6 +666,7 @@ Learning DSA in java.
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/saurabhedict/DSA-JAVA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/saurabhedict/DSA-JAVA/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/saurabhedict/DSA-JAVA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/saurabhedict/DSA-JAVA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/saurabhedict/DSA-JAVA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saurabhedict/DSA-JAVA/tree/master/1971-find-if-path-exists-in-graph) |
