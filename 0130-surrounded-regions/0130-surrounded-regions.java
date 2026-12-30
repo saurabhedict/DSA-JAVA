@@ -8,7 +8,7 @@ class Solution {
         if(j == 0 || j == m-1){
             safe[0] = false;
         }
-        if(visited[i][j] == true) return;
+        if(visited[i][j]) return;
         visited[i][j] = true;
         ArrayList<Integer> al = new ArrayList<>();
         al.add(i); al.add(j);
@@ -48,5 +48,6 @@ class Solution {
                 }
             }
         }
+
     }
 }
