@@ -6,19 +6,15 @@ class Solution {
          visited[i][j] = true;
         
         if(i>0 && !visited[i-1][j] && heights[i-1][j] >= heights[i][j]){
-            visited[i][j] = true;
               DFS(i-1, j, heights, visited);
         }
         if(i<n-1 && !visited[i+1][j] && heights[i+1][j] >= heights[i][j]){
-            visited[i][j] = true;
               DFS(i+1, j, heights, visited);
         }
         if(j>0 && !visited[i][j-1] && heights[i][j-1] >= heights[i][j]){
-            visited[i][j] = true;
               DFS(i, j-1, heights, visited);
         }
         if(j<m-1 && !visited[i][j+1] && heights[i][j+1] >= heights[i][j]){
-            visited[i][j] = true;
               DFS(i, j+1, heights, visited);
         }
     }
