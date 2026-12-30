@@ -6,7 +6,7 @@ class Solution {
         int m = heights[0].length;
         if(i == 0 || j == 0) pacific = true;
         if(i == n-1 || j == m-1) atlantic = true;
-        // if(pacific && atlantic) return;
+        if(pacific && atlantic) return;
         visited[i][j] = true;
         if(i>0 && !visited[i-1][j] && heights[i-1][j] <= heights[i][j]){
                 DFS(i-1, j, heights, visited);
