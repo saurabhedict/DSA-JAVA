@@ -57,6 +57,7 @@ Learning DSA in java.
 | [0724-find-pivot-index](https://github.com/saurabhedict/DSA-JAVA/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/saurabhedict/DSA-JAVA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/saurabhedict/DSA-JAVA/tree/master/0739-daily-temperatures) |
+| [0752-open-the-lock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0752-open-the-lock) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/saurabhedict/DSA-JAVA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/saurabhedict/DSA-JAVA/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/saurabhedict/DSA-JAVA/tree/master/0907-sum-of-subarray-minimums) |
@@ -255,6 +256,7 @@ Learning DSA in java.
 | [0567-permutation-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/saurabhedict/DSA-JAVA/tree/master/0647-palindromic-substrings) |
+| [0752-open-the-lock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saurabhedict/DSA-JAVA/tree/master/0953-verifying-an-alien-dictionary) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -376,6 +378,7 @@ Learning DSA in java.
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/saurabhedict/DSA-JAVA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0705-design-hashset](https://github.com/saurabhedict/DSA-JAVA/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/saurabhedict/DSA-JAVA/tree/master/0706-design-hashmap) |
+| [0752-open-the-lock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0752-open-the-lock) |
 | [0767-reorganize-string](https://github.com/saurabhedict/DSA-JAVA/tree/master/0767-reorganize-string) |
 | [0904-fruit-into-baskets](https://github.com/saurabhedict/DSA-JAVA/tree/master/0904-fruit-into-baskets) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saurabhedict/DSA-JAVA/tree/master/0953-verifying-an-alien-dictionary) |
@@ -674,6 +677,7 @@ Learning DSA in java.
 | [0684-redundant-connection](https://github.com/saurabhedict/DSA-JAVA/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/saurabhedict/DSA-JAVA/tree/master/0695-max-area-of-island) |
 | [0743-network-delay-time](https://github.com/saurabhedict/DSA-JAVA/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0752-open-the-lock) |
 | [0785-is-graph-bipartite](https://github.com/saurabhedict/DSA-JAVA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/saurabhedict/DSA-JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/saurabhedict/DSA-JAVA/tree/master/0802-find-eventual-safe-states) |
@@ -914,4 +918,8 @@ Learning DSA in java.
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/saurabhedict/DSA-JAVA/tree/master/0278-first-bad-version) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/saurabhedict/DSA-JAVA/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
