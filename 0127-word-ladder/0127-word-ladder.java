@@ -50,3 +50,7 @@ class Solution {
         return minMove;
     }
 }
+
+//Suppose set becomes empty, but your queue still contains words waiting to be processed.
+
+// Your current condition will stop BFS even though the queue has elements. You should process every element in the queue until either you find endWord or the queue becomes empty.
